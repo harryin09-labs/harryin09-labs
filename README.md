@@ -23,6 +23,9 @@ Building intelligent workflows, self-hosted infrastructure and practical AI solu
 | [**Oracle Coolify WordPress Operations**](https://github.com/harryin09-labs/oracle-coolify-wordpress-operations) | Verification-first deployment, security, backup and recovery guidance. |
 | [**OpenRouter Free Model Monitor**](https://github.com/harryin09-labs/openrouter-free-model-monitor) | Automated model catalog tracking and Telegram reporting. |
 
+| [**Listing Studio for Real Estate Brokers**](https://github.com/harryin09-labs/Listing-Studio-For-Real-Estate-Brokers) | Real estate application project with React and TypeScript. |
+| [**Harpreet Singh Lab**](https://github.com/harryin09-labs/Harpreet-Singh-Lab) | AI Studio development project. |
+
 [Browse all public repositories →](https://github.com/harryin09-labs?tab=repositories)
 
 ## Technology ecosystem
@@ -42,6 +45,8 @@ Building intelligent workflows, self-hosted infrastructure and practical AI solu
 ![Engineering workflow: audit, design, validate, deploy with approval, monitor](assets/engineering.svg)
 
 Security by design · Evidence before claims · Cost-conscious infrastructure · Reusable automation
+
+[Explore project architecture diagrams](docs/architecture.md) · [Watch the n8n dashboard demo](https://github.com/harryin09-labs/n8n-workflow-ranker/blob/main/docs/dashboard_demo.gif)
 
 ## GitHub activity
 
