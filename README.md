@@ -6,11 +6,10 @@
 
 Building intelligent workflows, self-hosted infrastructure and practical AI solutions.
 
-[Explore projects](#featured-projects) · [Technology](#technology-ecosystem) · [Engineering approach](#engineering-approach)
+[Live portfolio](https://harryin09-labs.github.io/harryin09-labs/) · [Explore projects](#featured-projects) · [Technology](#technology-ecosystem) · [Engineering approach](#engineering-approach)
 
 ![Harpreet Singh Lab — Build smarter. Automate better.](assets/banner.svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1600&color=3689F5&center=true&vCenter=true&width=540&lines=Build.+Automate.+Innovate.;AI+agents+and+intelligent+workflows;Cloud+infrastructure+and+DevOps" alt="Focus: AI agents, intelligent workflows, cloud infrastructure and DevOps" />
 
 </div>
 
@@ -22,7 +21,6 @@ Building intelligent workflows, self-hosted infrastructure and practical AI solu
 | [**n8n Workflow Ranker**](https://github.com/harryin09-labs/n8n-workflow-ranker) | Evidence-based workflow discovery, scoring, analytics and dashboard. |
 | [**Oracle Coolify WordPress Operations**](https://github.com/harryin09-labs/oracle-coolify-wordpress-operations) | Verification-first deployment, security, backup and recovery guidance. |
 | [**OpenRouter Free Model Monitor**](https://github.com/harryin09-labs/openrouter-free-model-monitor) | Automated model catalog tracking and Telegram reporting. |
-
 | [**Listing Studio for Real Estate Brokers**](https://github.com/harryin09-labs/Listing-Studio-For-Real-Estate-Brokers) | Real estate application project with React and TypeScript. |
 | [**Harpreet Singh Lab**](https://github.com/harryin09-labs/Harpreet-Singh-Lab) | AI Studio development project. |
 
@@ -50,8 +48,7 @@ Security by design · Evidence before claims · Cost-conscious infrastructure ·
 
 ## GitHub activity
 
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fharryin09-labs&query=%24.public_repos&label=Public%20repositories&color=0969DA&style=flat-square)](https://github.com/harryin09-labs?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/harryin09-labs?style=flat-square&color=0969DA)](https://github.com/harryin09-labs?tab=followers)
+[Public repositories](https://github.com/harryin09-labs?tab=repositories) · [Followers](https://github.com/harryin09-labs?tab=followers) · [Statistics workflow](https://github.com/harryin09-labs/harryin09-labs/actions/workflows/profile-stats.yml)
 
 [Contribution activity →](https://github.com/harryin09-labs#js-contribution-activity)
 
@@ -61,6 +58,6 @@ Security by design · Evidence before claims · Cost-conscious infrastructure ·
 
 **Build smarter. Automate better.**
 
-[GitHub profile](https://github.com/harryin09-labs) · [Portfolio source](https://github.com/harryin09-labs/harryin09-labs/tree/main/docs)
+[GitHub profile](https://github.com/harryin09-labs) · [Live portfolio](https://harryin09-labs.github.io/harryin09-labs/) · [Portfolio source](https://github.com/harryin09-labs/harryin09-labs/tree/main/docs)
 
 </div>
